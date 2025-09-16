@@ -1,0 +1,49 @@
+.container{
+    background-image: url(car\ 1.jpg);
+    
+    color: rgba(199, 156, 15, 0.938);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+
+}
+
+.nav-con{
+    border-radius: 40px;
+    display: flex;
+    justify-content: space-between;
+    padding-left:20px;
+    padding-right: 50px;
+    color: black;
+    font-size: 20px;
+
+}
+button{
+    border-radius: 10px;
+    width: 130px;
+    background-color: blue;
+    color: rgba(240, 232, 232, 0.897);
+    border: none;
+    font-size: 17px;
+}
+
+
+.nav{
+    display: inline-flex;
+    gap: 40px;
+    list-style-type: none;
+}
+h1{
+    display: inline-flex;
+     color: rgba(199, 156, 15, 0.938);
+
+
+}
+
+/* body code */
+
+.main-con{
+    text-align: center;
+    margin-top: 200px;
+}
